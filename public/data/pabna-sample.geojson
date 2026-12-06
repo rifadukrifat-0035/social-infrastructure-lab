@@ -1,0 +1,91 @@
+{
+  "type": "FeatureCollection",
+  "name": "SAMPLE DATA - replace with surveyed data",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sample health point",
+        "category": "health",
+        "source": "Synthetic demonstration",
+        "survey_date": null,
+        "license": "CC0-1.0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.236,
+          24.004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sample education point",
+        "category": "education",
+        "source": "Synthetic demonstration",
+        "survey_date": null,
+        "license": "CC0-1.0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.242,
+          24.011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sample community point",
+        "category": "community",
+        "source": "Synthetic demonstration",
+        "survey_date": null,
+        "license": "CC0-1.0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.247,
+          24.006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sample recreation point",
+        "category": "recreation",
+        "source": "Synthetic demonstration",
+        "survey_date": null,
+        "license": "CC0-1.0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.24,
+          23.998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sample markets point",
+        "category": "markets",
+        "source": "Synthetic demonstration",
+        "survey_date": null,
+        "license": "CC0-1.0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.25,
+          24.001
+        ]
+      }
+    }
+  ]
+}

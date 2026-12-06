@@ -1,0 +1,6 @@
+name,category,source,survey_date,license,longitude,latitude
+Sample health point,health,Synthetic demonstration,,CC0-1.0,89.236,24.004
+Sample education point,education,Synthetic demonstration,,CC0-1.0,89.242,24.011
+Sample community point,community,Synthetic demonstration,,CC0-1.0,89.247,24.006
+Sample recreation point,recreation,Synthetic demonstration,,CC0-1.0,89.24,23.998
+Sample markets point,markets,Synthetic demonstration,,CC0-1.0,89.25,24.001
