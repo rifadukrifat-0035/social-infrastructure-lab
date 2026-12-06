@@ -37,12 +37,12 @@ jobs:
 
       - name: Build site
         run: |
-          if [ -f package.json ]; then
+          if [ "$GITHUB_REPOSITORY" = "$GITHUB_REPOSITORY_OWNER/$GITHUB_REPOSITORY_OWNER.github.io" ]; then
             npm ci && npm run build
           else
-            mkdir -p out
-            touch out/.nojekyll
+            npm ci && BASE_PATH="/${GITHUB_REPOSITORY#*/}" npm run build
           fi
+          touch out/.nojekyll
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

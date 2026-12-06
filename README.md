@@ -1,5 +1,18 @@
 # Social Infrastructure Lab
 
-The website of the Social Infrastructure Lab in the Department of Urban and Regional Planning at PUST. It will share information about the lab, its people, research projects, publications, and news.
+Single-page showcase for the Social Infrastructure Lab at PUST.
 
-Setup coming in Phase 1
+## Run and build
+
+```bash
+npm install
+npm run dev
+npm run typecheck
+BASE_PATH=/social-infrastructure-lab npm run build
+```
+
+The static site is exported to `out/`. GitHub Pages deploys on pushes to `main`.
+
+## Edit content
+
+Edit lab copy and research areas in `src/data/lab.ts`, projects in `src/data/projects.ts`, team profiles in `src/data/team.ts`, and publications in `src/data/publications.ts`. Site identity and PI contact details are in `src/config/site.ts`. Keep draft copy marked with `draft: true`.
