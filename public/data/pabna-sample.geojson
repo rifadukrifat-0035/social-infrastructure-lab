@@ -13,10 +13,7 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          89.236,
-          24.004
-        ]
+        "coordinates": [89.236, 24.004]
       }
     },
     {
@@ -30,10 +27,7 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          89.242,
-          24.011
-        ]
+        "coordinates": [89.242, 24.011]
       }
     },
     {
@@ -47,10 +41,7 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          89.247,
-          24.006
-        ]
+        "coordinates": [89.247, 24.006]
       }
     },
     {
@@ -64,10 +55,7 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          89.24,
-          23.998
-        ]
+        "coordinates": [89.24, 23.998]
       }
     },
     {
@@ -81,10 +69,7 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          89.25,
-          24.001
-        ]
+        "coordinates": [89.25, 24.001]
       }
     }
   ]

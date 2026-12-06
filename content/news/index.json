@@ -1,1 +1,12 @@
-[{"slug":"sample-post","title":"Sample news post — placeholder","titleBn":"নমুনা সংবাদ — স্থানধারক","category":"news","date":null,"body":"Placeholder for an editorially approved lab update.","bodyBn":"অনুমোদিত ল্যাব সংবাদের জন্য সংরক্ষিত স্থান।","needsVerification":true}]
+[
+  {
+    "slug": "sample-post",
+    "title": "Sample news post — placeholder",
+    "titleBn": "নমুনা সংবাদ — স্থানধারক",
+    "category": "news",
+    "date": null,
+    "body": "Placeholder for an editorially approved lab update.",
+    "bodyBn": "অনুমোদিত ল্যাব সংবাদের জন্য সংরক্ষিত স্থান।",
+    "needsVerification": true
+  }
+]
