@@ -5,7 +5,7 @@ Single-page showcase for the Social Infrastructure Lab at PUST.
 ## Run and build
 
 ```bash
-npm install
+npm ci
 npm run dev
 npm run typecheck
 BASE_PATH=/social-infrastructure-lab npm run build

@@ -10,15 +10,12 @@
   --coral: #a5432e;
 }
 
-* {
-  scroll-margin-top: 6rem;
-}
-
 html {
   scroll-behavior: smooth;
 }
 
 body {
+  margin: 0;
   background: var(--paper);
   color: var(--ink);
   font-family: var(--font-inter), sans-serif;
@@ -171,12 +168,12 @@ input:focus-visible {
 
 .section-title {
   margin-top: 0.8rem;
+  color: var(--ink);
   font-family: var(--font-source-serif), Georgia, serif;
   font-size: clamp(2.2rem, 4vw, 3.2rem);
   font-weight: 600;
   letter-spacing: -0.035em;
   line-height: 1.12;
-  color: var(--ink);
 }
 
 .button {
@@ -247,7 +244,8 @@ input:focus-visible {
   transform: translateY(-3px);
 }
 
-.research-card {
+.research-card,
+.project-card {
   padding: 1.5rem;
 }
 
@@ -264,7 +262,6 @@ input:focus-visible {
 .project-card {
   display: flex;
   flex-direction: column;
-  padding: 1.5rem;
 }
 
 .status-badge,
