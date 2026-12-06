@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "slug": "ashraf-uddin-fahim",
+    "title": "",
+    "group": "pi",
+    "interests": [],
+    "links": {},
+    "role": null,
+    "needsVerification": true
+  },
+  {
+    "slug": "rifadul-islam-rifat",
+    "title": "Md. Rifadul Islam Rifat",
+    "group": "member",
+    "role": "Student Research Assistant",
+    "body": "Undergraduate student, BURP, PUST (expected 2028).",
+    "interests": [
+      "GeoAI",
+      "Remote sensing",
+      "Urban heat and climate resilience"
+    ],
+    "links": {
+      "LinkedIn": "https://linkedin.com/in/rifadul-rifat",
+      "GitHub": "https://github.com/rifadukrifat-0035",
+      "Portfolio": "https://rifadukrifat-0035.github.io/rifat-portfolio"
+    },
+    "needsVerification": true
+  }
+]

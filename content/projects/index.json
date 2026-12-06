@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "slug": "manufacturing-and-poverty",
+    "title": "Exploring the Spatial Pattern of Small and Medium sized Manufacturing Industries for Poverty Alleviation in Bangladesh: A Case of Pabna, Sirajganj and Kushtia Districts",
+    "body": null,
+    "theme": null,
+    "funder": "Ministry of Planning",
+    "period": "2023–2025",
+    "status": "ongoing",
+    "needsVerification": true
+  },
+  {
+    "slug": "multimodal-travel",
+    "title": "Behavioral Aspect of Multimodal Travel in industrial based Urban areas of Bangladesh: A Case Study on Savar Paurashava",
+    "body": null,
+    "theme": null,
+    "funder": null,
+    "period": null,
+    "status": "completed",
+    "needsVerification": true
+  },
+  {
+    "slug": "student-smartphone-use",
+    "title": "Smartphone Addiction, Attitudes and Purpose of Use among the Students of Secondary and Higher Secondary Institution",
+    "body": null,
+    "theme": null,
+    "funder": null,
+    "period": null,
+    "status": "completed",
+    "needsVerification": true
+  }
+]
